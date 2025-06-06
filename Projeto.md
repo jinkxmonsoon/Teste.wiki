@@ -235,6 +235,36 @@ Investigar como dados captados por dispositivos vestíveis inteligentes (como re
 Se quiser, posso montar um **modelo de artigo científico com introdução, revisão teórica e proposta experimental**, ou adaptar isso para um **formato de projeto** se for para conferência, edital ou submissão. Deseja seguir com essa estrutura?
 
 
+🔍 1. Avanço Científico: Compreensão da UX Adaptativa em Cenários Reais
+Dispositivos vestíveis com IA estão evoluindo de ferramentas passivas para agentes proativos, capazes de adaptar a interface com base no estado físico e emocional do usuário. No entanto, ainda há uma lacuna na literatura quanto à aceitação, eficácia e limites da adaptação da interface em tempo real. Este artigo contribuiria ao:
+
+Avançar o conhecimento sobre interfaces empáticas mediadas por IA;
+
+Avaliar os impactos cognitivos, afetivos e funcionais dessa adaptação na UX;
+
+Propor um modelo teórico-prático para avaliação de UX em contextos adaptativos, que pode ser reutilizado por outros pesquisadores.
+
+🤖 2. Utilidade Tecnológica: Diretrizes para Projetistas de IA e UX
+Empresas que desenvolvem produtos com IA embarcada (como smartwatches, anéis de saúde ou óculos inteligentes) enfrentam o desafio de balancear personalização, previsibilidade e controle do usuário. O artigo fornece:
+
+Diretrizes práticas de design para adaptar interfaces com segurança e aceitabilidade;
+
+Avaliação baseada em dados reais sobre o que adaptar, quando adaptar e como não ultrapassar a linha da intrusão;
+
+Um framework reutilizável que pode ser embutido no desenvolvimento de novos produtos por engenheiros, designers e desenvolvedores de IA embarcada.
+
+🧑‍🤝‍🧑 3. Relevância Social: Interface mais humana e consciente
+O artigo toca diretamente em uma preocupação crescente da sociedade:
+
+"Até que ponto queremos que a tecnologia nos conheça, antecipe nossas ações e aja por nós?"
+
+Ele será útil para:
+
+Discutir o equilíbrio entre assistência e autonomia do usuário, especialmente em contextos sensíveis como trabalho, saúde mental, sono e produtividade;
+
+Informar políticas de design ético e transparente em sistemas vestíveis, ajudando a proteger o usuário de experiências manipuladoras ou indesejadas;
+
+Apoiar a criação de tecnologias mais inclusivas e centradas no humano, que se moldam ao usuário sem retirar sua agência.
 ------ 
 
 PROJETO BERNA: 
