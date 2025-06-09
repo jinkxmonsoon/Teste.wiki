@@ -39,5 +39,62 @@ O artigo utiliza uma abordagem qualitativa, explorando múltiplas fontes para di
 	•	A partir das análises, o artigo culmina em proposições de boas práticas, recomendações políticas e princípios para o desenvolvimento ético de IA embarcada.
 
 ⸻
+Excelente pergunta, Lucas. Com base na proposta que estamos desenvolvendo, aqui está a resposta estruturada para as perguntas:
 
-Se quiser, posso já esboçar a seção de Metodologia com base nessas ideias. Deseja que eu comece?
+⸻
+
+🧪 Metodologia
+
+A metodologia proposta é experimental mista (quantitativa e qualitativa), com um estudo de caso controlado utilizando dispositivos vestíveis reais. A estrutura metodológica seria:
+
+Etapas:
+	1.	Seleção dos Dispositivos e IA:
+	•	Smartwatch, anel inteligente e/ou óculos com sensores de batimento, movimento, voz, etc.
+	•	Algoritmo de IA leve (ex: Random Forest, heurísticas ou uma pequena rede neural) que adapta a interface com base em estados fisiológicos.
+	2.	Desenvolvimento/Configuração da Interface Adaptativa:
+	•	Com apoio do designer da equipe, criar duas versões de interface: adaptativa vs. estática.
+	•	A interface adaptativa reage ao estado do usuário (por exemplo: em momentos de estresse, silencia notificações, muda cores, etc.).
+	3.	Experimento com Usuários (mínimo 6–10 participantes):
+	•	Teste com uso diário dos dispositivos por um período de 5 a 7 dias.
+	•	Registro de dados: sinais fisiológicos, uso do dispositivo, frequência de adaptação da interface, respostas comportamentais.
+	4.	Coleta de Feedback e UX:
+	•	Aplicação de questionários validados (ex: SUS, UEQ, NASA-TLX).
+	•	Entrevistas semiestruturadas para avaliação qualitativa.
+	•	Análise da percepção sobre personalização, conforto, previsibilidade e controle.
+	5.	Análise de Dados:
+	•	Estatísticas descritivas e comparação entre grupos.
+	•	Análise temática do conteúdo das entrevistas.
+	•	Discussão com base em conceitos de UX adaptativa, agency, transparência e confiança.
+
+⸻
+
+🧭 Linha de Pesquisa
+
+A proposta se insere na interseção das seguintes linhas de pesquisa:
+	•	Interação Humano-Computador (IHC) / UX
+	•	IA Embarcada e Affective Computing
+	•	Computação Ubíqua e Sensível ao Contexto (Context-Aware Computing)
+	•	Design Centrado no Usuário com Sistemas Inteligentes
+
+Essa abordagem é interdisciplinar, conectando ciência da computação, design de interação e ciências cognitivas.
+
+⸻
+
+📘 Tipo de Artigo
+
+O tipo de artigo é claramente um:
+
+🔬 Artigo de Implementação Experimental com Estudo de Caso Avaliativo
+
+Este não é um survey nem uma revisão sistemática.
+Também não é puramente técnico (ex: benchmark de IA), pois foca na experiência do usuário e impacto da adaptação.
+
+Formato típico:
+	•	Introdução + Motivação
+	•	Revisão teórica contextual (IA adaptativa + UX em wearables)
+	•	Descrição da metodologia experimental
+	•	Resultados quantitativos + qualitativos
+	•	Discussão crítica
+	•	Proposta de framework ou diretrizes
+
+⸻
