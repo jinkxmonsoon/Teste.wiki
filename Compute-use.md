@@ -1,138 +1,279 @@
-Ótimo, Lucas. Com base nisso, aqui vai um aprofundamento de um projeto que une:
-	•	O tema “IA como Agente Decisor”
-	•	A realidade estendida (XR) como campo experimental
-	•	E os óculos inteligentes como objeto central
+Entendi perfeitamente, Lucas. Isso torna o projeto ainda mais interessante, pois estamos lidando com um sistema ciberfísico sensível ao contexto, no qual a IA percebe o ambiente via XR, mas atua concretamente no mundo físico real. Com base nisso, aqui está a reformulação do trecho anterior e o ajuste na modelagem da experiência para refletir essa lógica.
 
 ⸻
 
-🧠 Título Provisório
+✍️ Reformulação do Objetivo com Ênfase na Ação no Mundo Real
 
-“Da Sugestão à Ação: Investigando o Papel Autônomo da IA em Óculos Inteligentes com Experiências XR”
+Objetivo Geral (versão ajustada):
 
-⸻
-
-🎯 Objetivo Geral
-
-Investigar como sistemas de inteligência artificial embarcados em óculos inteligentes podem assumir ações autônomas, ultrapassando a função de sugestão e atuando diretamente na mediação, filtragem ou execução de tarefas no ambiente XR, avaliando seus impactos na percepção de controle, utilidade e responsabilidade por parte do usuário.
+Este trabalho tem como objetivo investigar os efeitos do uso de sistemas de IA autônomos embarcados em óculos inteligentes no contexto de realidade estendida (XR), com foco em situações em que o agente artificial não apenas interage virtualmente, mas executa ações concretas no mundo real em nome do usuário, sem sua instrução direta. Busca-se compreender como essa forma de atuação proativa, fundamentada no conceito de computer in use, afeta a percepção de controle, utilidade e confiança dos usuários em ambientes cotidianos mediados por XR.
 
 ⸻
 
-🧪 Metodologia - Visão Geral
+🧪 Modelagem de Experiência com Ação no Mundo Real
 
-A pesquisa será teórico-prática, composta por:
+🎯 Princípio Central
 
-1. Revisão Crítica
-	•	Levantamento e análise de casos em que IA já atua de forma autônoma em dispositivos vestíveis, com foco em óculos XR (ex: Ray-Ban Meta, Nreal, Magic Leap).
-	•	Estudo de frameworks éticos e técnicos sobre delegação de decisão em IA.
-
-2. Modelagem Experimental: “Computer in Use” em Óculos XR
-	•	Desenvolvimento ou simulação de um protótipo com IA embarcada capaz de tomar decisões automaticamente (ex: filtrar sons, responder mensagens, alterar elementos gráficos em realidade aumentada sem comando explícito).
-	•	A experiência será centrada em um cenário controlado (ex: reunião de trabalho com distrações, ou ambiente urbano com sobrecarga informacional).
-
-Exemplo: Óculos detecta que o usuário está distraído e automaticamente oculta informações irrelevantes da sobreposição AR ou responde por ele a uma pergunta repetida.
-
-3. Coleta de Dados com Usuários
-	•	Aplicação da experiência com participantes (pode ser por simulação gravada ou interação real).
-	•	Levantamento da percepção de:
-	•	Autonomia percebida
-	•	Perda de controle
-	•	Utilidade
-	•	Confiabilidade e desconforto
-
-4. Análise Qualitativa e Crítica
-	•	Interpretação dos dados sobre aceitação, utilidade e risco.
-	•	Comparação com os níveis de autonomia artificial definidos na teoria.
+A IA percebe o ambiente por meio dos sensores do óculos inteligente (visão, som, localização, comandos) e atua diretamente no mundo real, por exemplo:
+	•	Enviando mensagens.
+	•	Aceitando compromissos.
+	•	Comandando dispositivos físicos.
+	•	Fazendo pagamentos automáticos.
+	•	Interagindo com outros agentes (humanos ou digitais) por você.
 
 ⸻
 
-❓ Hipóteses de Pesquisa
-	•	Usuários aceitam ações autônomas quando o benefício percebido supera a perda de controle.
-	•	Sistemas “computer in use” são mais aceitos em contextos de alta carga cognitiva.
-	•	A percepção de agência da IA varia conforme a transparência e previsibilidade da ação.
+🎮 Exemplo de Experiência: “Assistente Pessoal Autônomo em Rotina Urbana”
+
+Cenário:
+O usuário caminha em um ambiente urbano (real ou simulado), usando óculos XR com IA embarcada.
+
+Tarefa real do usuário:
+Ir a uma cafeteria, pegar um pedido, encontrar um colega e voltar ao trabalho.
+
+Ações que a IA pode realizar no mundo real, com base em inferência contextual:
+	1.	Confirmar ou reagendar automaticamente um compromisso ao perceber que o usuário está atrasado (com base em GPS e hora).
+	2.	Enviar uma mensagem pro colega informando que ele está chegando.
+	3.	Fazer o pagamento via reconhecimento facial e comando silencioso (ou biometria passiva).
+	4.	Escolher e tocar uma música de fundo, com base em ritmo de caminhada.
+	5.	Ativar o modo “não perturbe” e silenciar o celular ao perceber entrada em reunião.
 
 ⸻
 
-📚 Fontes Recomendadas
-	•	“The Design of Future Things” – Donald Norman (fala sobre autonomia em objetos inteligentes)
-	•	IEEE - P7000 series (padrões éticos para sistemas autônomos)
-	•	Research papers sobre XR + autonomy (ex: AI in Augmented Reality – ACM CHI)
-	•	Relatórios técnicos da Meta e da Apple Vision Pro sobre automação proativa
+🧠 Foco da Avaliação
+	•	O usuário não deu o comando explícito.
+	•	A IA usou inferência sobre contexto, rotina e comportamento.
+	•	As ações foram reais e visíveis no mundo físico, e não apenas representações visuais em XR.
 
 ⸻
 
-✅ Contribuições Esperadas
-	•	Um modelo de decisão autônoma contextual para IA em XR.
-	•	Insights práticos sobre o limiar da aceitação do usuário.
-	•	Proposta de guidelines para ação autônoma assistida em óculos inteligentes.
+📊 Coleta de Dados (ajustada)
+	•	Gravação da jornada do usuário com anotações dos momentos em que a IA atuou por conta própria.
+	•	Feedback após a experiência, com foco nas seguintes perguntas:
+	•	Você sentiu que perdeu o controle?
+	•	A IA acertou ao agir por você?
+	•	Você confiaria nessa automação no seu dia a dia?
 
 ⸻
 
-Perfeito! Aqui estão os dois pontos solicitados:
+Esse tipo de projeto pode ser considerado tanto em pesquisa aplicada quanto em teses de mestrado/doutorado. Se quiser, posso agora te ajudar a:
+	1.	Definir o caso experimental completo (roteiro, variantes, interações esperadas);
+	2.	Criar o fluxo de decisão da IA no cenário descrito;
+	3.	Estruturar a introdução e metodologia completa para um artigo científico.
 
-⸻
+Quer seguir por algum desses caminhos?
 
-✍️ Texto Inicial para Introdução e Objetivo
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Ótimo, Lucas! A seguir, te entrego os três blocos que você solicitou, integrando o conceito de computer in use com a atuação da IA via óculos inteligentes em ambiente XR, mas com ações reais no mundo físico:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">✅ 1.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">Caso Experimental Completo</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">🧪 Nome do Experimento:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">“Assistente Autônomo por Óculos Inteligentes: Ação Pró-Usuário em Rotina Urbana”</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">🎯 Objetivo do Experimento:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Avaliar a aceitação, utilidade e percepção de controle do usuário diante de ações autônomas reais executadas pela IA embarcada nos óculos XR, sem comando direto.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">📍 Cenário:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Usuário sai do trabalho com a missão de:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Ir até uma cafeteria.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Pegar um pedido feito anteriormente.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Encontrar um colega.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Voltar à empresa.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">🤖 Ações realizadas pela IA<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">(sem autorização explícita):</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
 
-Introdução (versão preliminar):
+Situação detectada | Ação real executada pela IA | Tipo de inferência
+-- | -- | --
+Usuário está 7 min atrasado para encontrar o colega | Mensagem automática enviada para o colega: “Já estou a caminho, chego em breve.” | Tempo + local + agenda
+Proximidade da cafeteria e fila visual detectada | IA faz o pagamento pelo pedido antecipadamente via app ou NFC | Geolocalização + reconhecimento visual + histórico
+Ao se aproximar da reunião | IA silencia celular, ativa modo foco | Localização + histórico de reuniões
+Ao identificar estresse (pelo ritmo de caminhada e tom de voz) | Inicia playlist relaxante | Biometria + padrões passados
+Entra no prédio da empresa | IA liga automaticamente o computador e abre os arquivos do projeto atual | Local + dia da semana + hora
 
-A crescente incorporação de inteligência artificial em dispositivos vestíveis tem promovido uma mudança significativa no paradigma de interação humano-computador. Com os avanços em realidade estendida (XR) e o desenvolvimento de óculos inteligentes, abre-se espaço para que sistemas de IA deixem de ser meros assistentes e passem a atuar como agentes decisores, capazes de agir autonomamente em ambientes dinâmicos e sensíveis ao contexto. Esse deslocamento do papel da IA — de recomendadora para executora — levanta implicações técnicas, éticas e cognitivas ainda pouco exploradas, especialmente quando a máquina passa a agir sem consulta explícita ao usuário.
 
-Neste contexto, a noção de computer in use se torna central: ao invés de aguardar uma ordem ou sugestão, o sistema atua por conta própria com base em sensores, padrões e inferências contextuais. Embora tal abordagem prometa reduzir a sobrecarga cognitiva e otimizar a tomada de decisão em ambientes complexos, ela também desafia o sentimento de controle do usuário e redistribui as fronteiras da responsabilidade.
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">🧠 Avaliação pós-tarefa:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Escalas de Likert sobre: confiança, controle, utilidade, desconforto.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Pergunta aberta: “Quais ações deveriam ou não ter sido realizadas pela IA?”</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Observação: momentos em que o usuário percebeu ou não a intervenção.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">🔁 2.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">Fluxograma de Decisão da IA no Cenário</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">[Início da Jornada]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>↓</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">[Leitura de sensores: GPS, microfone, câmera, calendário]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>↓</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">[Contexto detectado: rotina urbana]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>↓</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">╔════════════════════════════════════════════════╗</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">║<span class="Apple-converted-space">&nbsp; </span>A IA detecta eventos relevantes no ambiente: ║</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">╚════════════════════════════════════════════════╝</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>↓</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">┌─────────────┐ <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>┌──────────────┐<span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>┌────────────┐</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">│ Está atrasado? ───▶ │ Enviar msg?<span class="Apple-converted-space">&nbsp; </span>│ ───▶ │ Envia SMS<span class="Apple-converted-space">&nbsp; </span>│</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">└─────────────┘ <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>└──────────────┘<span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>└────────────┘</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>↓</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">┌────────────┐ <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>┌────────────────────┐<span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>┌──────────────┐</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">│ Está na fila? ──▶ │ Pode pagar online?<span class="Apple-converted-space">&nbsp; </span>│ ──▶ │ Realiza o pagamento │</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">└────────────┘ <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>└────────────────────┘<span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>└──────────────┘</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none"><span class="Apple-converted-space">&nbsp;&nbsp; &nbsp; &nbsp; </span>↓</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">┌────────────┐ <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>┌────────────────────┐<span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>┌──────────────┐</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">│ Está entrando na empresa? ─▶ │ É horário de trabalho? │ ─▶ │ Liga computador │</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000"><span style="font-family: 'Courier'; font-weight: normal; font-style: normal; font-size: 13.00px; font-kerning: none">└────────────┘ <span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>└────────────────────┘<span class="Apple-converted-space">&nbsp; &nbsp; &nbsp; </span>└──────────────┘</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Cada decisão usa regras de contexto + aprendizado de comportamento anterior.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">📄 3.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">Estrutura de Artigo Científico (com sugestões de conteúdo)</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Título:</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Da Sugestão à Ação: Experimento com Atores Autônomos em Óculos XR com Atuação no Mundo Real</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">1.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Introdução</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Contextualização do avanço da IA em dispositivos vestíveis.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Limites da atuação atual: sugestão vs. ação autônoma.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Óculos XR como espaço privilegiado para percepção e atuação proativa.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Lacuna: poucos estudos avaliam IA que atua de forma real no mundo físico sem permissão direta.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Objetivo da pesquisa.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">2.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Referencial Teórico</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Computer in Use vs Computer on the Loop.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Níveis de autonomia em sistemas computacionais.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Realidade Estendida (XR) e sensores contextuais.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Estudos prévios sobre confiança, agência e controle.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Ética da automação e responsabilidade distribuída.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">3.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Metodologia</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Participantes: 15 a 20 indivíduos, com experiência moderada com tecnologia.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Equipamento: óculos XR com simulação de IA embarcada ou protótipo funcional.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Cenário: rotina urbana controlada.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Atuação da IA: ações reais tomadas sem comando direto (mensagem, pagamento, etc).</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Coleta de dados:</span><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"><br>
+</span></li>
+<ul style="list-style-type: circle">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Questionários pós-experiência.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Registro de logs.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Entrevistas abertas.</span></li>
+</ul>
+<li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Critérios analisados: percepção de utilidade, perda de controle, confiança e desconforto.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">4.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Resultados Esperados</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Taxonomia de tipos de ações aceitas ou rejeitadas.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Tendência dos usuários a aceitarem ações “de baixo risco”.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Maior aceitação quando há benefício claro e contextualização transparente.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Dificuldade de aceitação em decisões que envolvem comunicação interpessoal ou finanças.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">5.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Discussão</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Comparação com literatura sobre agentes autônomos.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Implicações para o design de sistemas proativos.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Ética e transparência em IA que atua no mundo físico.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Limites entre conveniência e vigilância.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">6.<span class="Apple-converted-space">&nbsp;</span></span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Conclusão e Trabalhos Futuros</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<ul style="list-style-type: disc">
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Síntese das contribuições.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Proposta de framework para ações autônomas aceitáveis.</span></li>
+<li style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Expansão para domínios como saúde, logística ou educação.</span></li>
+</ul>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Se quiser, posso te ajudar a escrever cada seção agora com base nessa estrutura, ou podemos montar um modelo visual da arquitetura do sistema de IA embarcada. Como deseja prosseguir?</span></p>
+<br class="Apple-interchange-newline">
 
-Objetivo Geral:
-
-Este trabalho tem como objetivo investigar os efeitos do uso de IA autônoma embarcada em óculos inteligentes, avaliando como a atuação proativa desses sistemas em contextos de realidade estendida (XR) influencia a percepção de controle, utilidade e confiança dos usuários. Para isso, será modelada e testada uma experiência prática baseada no conceito de computer in use, onde a IA age diretamente em nome do usuário, sem instrução explícita, realizando ações contextualmente relevantes em ambientes XR.
-
-⸻
-
-🧪 Esboço Detalhado da Simulação/Experiência em XR
-
-🧱 Contexto Simulado
-
-Um cenário urbano com múltiplas fontes de estímulo visual, sonoro e informacional — representado em um ambiente XR — no qual o usuário participa de uma tarefa (ex: caminhada com navegação, conversação remota, reunião híbrida, etc.).
-
-⸻
-
-🎮 Ambiente XR
-	•	Criado com Unity + AR Foundation (ou simulado com vídeo + sobreposição).
-	•	Dados sensoriais simulados ou reais (sons, voz, geolocalização, movimento ocular).
-	•	Os óculos inteligentes atuam como interface — reais ou prototipados com smartphone e óculos AR low-cost.
-
-⸻
-
-🤖 Atuação da IA
-
-A IA embarcada poderá:
-	1.	Ocultar distrações visuais automaticamente (ex: placas irrelevantes, pop-ups publicitários).
-	2.	Responder por voz sintetizada em interações repetitivas, detectando intenção e contexto.
-	3.	Ajustar volume de notificações, bloqueando interrupções durante falas importantes.
-	4.	Realizar mudanças na interface sem autorização explícita, como redirecionar caminho, ativar modo de concentração ou “esconder” elementos.
-
-⸻
-
-👤 Participantes
-	•	Número: 10 a 20 usuários voluntários.
-	•	Perfil: usuários com familiaridade média com tecnologia.
-	•	Método: cada um realiza a experiência duas vezes — com e sem intervenção autônoma.
-
-⸻
-
-📈 Coleta de Dados
-	•	Questionários pós-experiência sobre percepção de controle, utilidade, confiança e desconforto.
-	•	Registro de logs: quantas vezes a IA atuou, se a pessoa notou, e como reagiu.
-	•	Gravações em vídeo/simulação para análise comportamental.
-
-⸻
-
-📊 Análise
-	•	Comparação quantitativa (ex: NPS, escalas de Likert) e qualitativa (entrevistas abertas).
-	•	Avaliação do nível de aceitabilidade e dos fatores que favorecem ou inibem a confiança na ação autônoma.
-
-⸻
-
-Se quiser, posso agora:
-	•	Gerar uma estrutura completa do artigo.
-	•	Ajudar a construir os questionários de coleta.
-	•	Criar um mapa conceitual ou fluxograma da simulação.
-
-Como prefere seguir?
