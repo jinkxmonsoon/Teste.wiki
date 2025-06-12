@@ -151,3 +151,132 @@ Semana | Atividades Principais
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Se quiser, posso começar a redigir já a Introdução e a seção 2. De Rejeição a Expectativa, ou preparar uma planilha de controle das leituras e progresso. Como prefere seguir?</span></p>
 <br class="Apple-interchange-newline">
+
+
+
+———///——
+
+Claro, Lucas! Abaixo está uma versão mais detalhada do plano de trabalho em 5 semanas, com tarefas específicas por etapa, metas de produção de texto, e divisão clara entre leitura, escrita e revisão.
+
+⸻
+
+📅 Plano de Trabalho Detalhado – 5 Semanas
+
+⸻
+
+✅ Semana 1 – Delimitação, Revisão Inicial e Planejamento Teórico
+
+Objetivo: Construir a base teórica do artigo e delimitar com clareza o escopo do problema.
+
+Tarefas:
+	•	Refinar as perguntas centrais do artigo, como:
+	•	Por que o Google Glass falhou e os novos óculos estão sendo bem recebidos?
+	•	Que riscos éticos a IA embarcada impõe à sociedade contemporânea?
+	•	Quais os limites da vigilância pessoal em ambientes públicos?
+	•	De quem é a responsabilidade quando um sistema autônomo grava e interpreta dados sem consentimento?
+	•	Estabelecer palavras-chave para buscas bibliográficas:
+“wearable AI”, “ethics of surveillance”, “accountability in AI”, “public perception AI”, “Google Glass backlash”, “smart glasses regulation” etc.
+	•	Levantar de 12 a 15 artigos científicos e 5 reportagens para análise crítica (alguns já estão nos PDFs enviados).
+	•	Fichar pelo menos 10 artigos relevantes, com:
+	•	Tipo de publicação
+	•	Questão central
+	•	Contribuição teórica/metodológica
+	•	Aplicação para seu artigo
+	•	Estruturar documento base do artigo (modelo LaTeX ou Word com seções).
+	•	Criar planilha de controle com colunas: Título, Fonte, Resumo, Aplicação, Status de leitura.
+
+Entrega da semana:
+	•	Documento com justificativa, objetivos e escopo.
+	•	Planilha de leituras iniciada.
+	•	Documento base do artigo criado.
+
+⸻
+
+✅ Semana 2 – Escrita da Introdução e Seção Histórica
+
+Objetivo: Escrever a introdução e contextualizar a questão central a partir do caso Google Glass.
+
+Tarefas:
+	•	Escrever a seção “Introdução” com:
+	•	Apresentação do problema
+	•	Lacuna na literatura
+	•	Justificativa clara
+	•	Objetivos
+	•	Estrutura do artigo
+	•	Escrever a seção “De Rejeição a Expectativa”, incluindo:
+	•	Linha do tempo resumida do Google Glass (2012–2015) com rejeição social
+	•	Discussão sobre os óculos de hoje (Meta Ray-Ban, Apple Vision Pro)
+	•	Reflexão crítica sobre mudanças culturais, estéticas e políticas
+	•	Incluir pelo menos 5 referências comentadas nessas seções
+
+Entrega da semana:
+	•	Primeira versão completa da Introdução e da seção histórica
+	•	Tabela comparativa: Google Glass vs. Dispositivos atuais
+	•	Leitura finalizada de ao menos 10 artigos
+
+⸻
+
+✅ Semana 3 – Escrita das Seções Éticas e Sociotécnicas
+
+Objetivo: Discutir ética na coleta de dados, responsabilidade e aceitação social.
+
+Tarefas:
+	•	Redigir a seção “Coleta de Dados e Riscos Éticos”:
+	•	Privacidade, consentimento, vigilância algorítmica
+	•	Citar “The Ethics of Generative AI” e outros estudos sobre vieses, inferência e uso não autorizado
+	•	Redigir a seção “Responsabilidade e Accountability”:
+	•	Discussão de frameworks (AT-EASE, ACM Code)
+	•	Exemplos de casos onde responsabilidade é ambígua (IA que grava sem comando explícito)
+	•	Redigir “A Nova Aceitação da Vigilância Pessoal”:
+	•	Discutir o novo imaginário da vigilância: estilo, status, conveniência
+	•	Fundar a análise em “Ethics, Empathic Human-AI Partnering” e teorias como ética das virtudes
+	•	Inserir pelo menos 6 novas referências científicas
+
+Entrega da semana:
+	•	3 seções completas
+	•	Lista cruzada com referências utilizadas por seção
+	•	Planilha de leituras com 100% dos artigos fichados
+
+⸻
+
+✅ Semana 4 – Diretrizes Éticas e Conclusão
+
+Objetivo: Finalizar as seções propositivas e concluir o raciocínio central do artigo.
+
+Tarefas:
+	•	Redigir a seção “Diretrizes Éticas”, com:
+	•	Recomendações para desenvolvedores, usuários e reguladores
+	•	Propostas com base em design centrado no humano, transparência e auditabilidade
+	•	Redigir a “Conclusão”, abordando:
+	•	Síntese dos argumentos
+	•	Contribuição para o debate ético e tecnológico
+	•	Limitações do estudo
+	•	Sugestão de pesquisas futuras (ex: estudos empíricos com usuários)
+	•	Revisar coerência entre objetivo e conclusão
+
+Entrega da semana:
+	•	Seções finais redigidas
+	•	Todas as seções com citações completas
+	•	Lista completa de referências bibliográficas
+
+⸻
+
+✅ Semana 5 – Revisão Geral e Preparação para Submissão
+
+Objetivo: Realizar a revisão fina e preparar o artigo para submissão.
+
+Tarefas:
+	•	Revisar ortografia, gramática e fluidez textual
+	•	Verificar se todas as fontes estão formatadas corretamente (APA, IEEE, ABNT, etc.)
+	•	Adicionar tabelas e figuras (ex: linha do tempo, quadro de comparação entre dispositivos)
+	•	Verificar critérios da revista/conferência alvo
+	•	Produzir versão final em PDF e/ou LaTeX
+	•	Se possível, enviar para leitura crítica de colega ou professor
+
+Entrega da semana:
+	•	Artigo finalizado e formatado
+	•	Pronto para submissão ou pré-apresentação
+
+⸻
+
+Se desejar, posso também montar um modelo em LaTeX ou Word com as seções estruturadas, ou te ajudar a criar a planilha de controle de leituras. Deseja isso?
