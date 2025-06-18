@@ -179,3 +179,14 @@ Treinamento escalável | LLMs usados como simuladores de usuário reduzem custo 
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Times New Roman'; -webkit-text-stroke: #000000; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
 <p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 19.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 19.00px; font-kerning: none">Quer que eu transforme isso em uma tabela visual para slide ou diagrama com fluxo LLM → VLM → Robotic Policy? 🚀✨</span></p>
 <br class="Apple-interchange-newline">
+
+
+Perfeito, Lucas! Aqui está uma introdução curta (3-4 frases) para contextualizar a apresentação dos modelos, alinhada ao tom técnico-profissional que você vem usando:
+
+⸻
+
+Para viabilizar agentes inteligentes realmente situados — capazes de entender linguagem, interpretar o ambiente e agir de forma autônoma — é essencial combinar diferentes classes de modelos de inteligência artificial. Entre eles, destacam-se os Large Language Models (LLMs), os Vision-Language Models (VLMs) e os Robotic Foundation Models, cada um com papéis complementares no pipeline de percepção, raciocínio e controle. Esses modelos funcionam como o “cérebro” multimodal do agente, permitindo planejar ações, gerar linguagem natural e executar tarefas em tempo real. A seguir, detalha-se como cada tipo contribui, suas vantagens práticas e as limitações atuais que ainda desafiam aplicações em XR e ambientes inteligentes.
+
+⸻
+
+Se quiser, posso ajustar para um tom mais executivo, mais acadêmico ou mais focado em casos de uso. Quer uma versão extra? 🚀✨
